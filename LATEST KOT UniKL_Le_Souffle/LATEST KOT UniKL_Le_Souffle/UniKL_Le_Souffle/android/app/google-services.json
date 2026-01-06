@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "603351386486",
+    "project_id": "unikl-le-souffle",
+    "storage_bucket": "unikl-le-souffle.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603351386486:android:9d6488147848a98deed257",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAsL_ufqyof4NGCYJdgImk5E-jCr6cM0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603351386486:android:39ef865d53fc239ceed257",
+        "android_client_info": {
+          "package_name": "com.example.unikl_le_souffle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAsL_ufqyof4NGCYJdgImk5E-jCr6cM0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603351386486:android:c0e0c798b0299f01eed257",
+        "android_client_info": {
+          "package_name": "le.souffle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAsL_ufqyof4NGCYJdgImk5E-jCr6cM0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
